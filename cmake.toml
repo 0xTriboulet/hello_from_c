@@ -1,0 +1,12 @@
+# Reference: https://build-cpp.github.io/cmkr/cmake-toml
+[project]
+name = "hello_from_c"
+
+# get hello_from_rust
+[fetch-content.hello_from_rust]
+git = "https://github.com/0xTriboulet/hello_from_rust"
+
+[target.hello_from_c]
+type = "executable"
+sources = ["src/main.c"]
+link-libraries = ["hello_from_rust"]
