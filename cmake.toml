@@ -1,6 +1,7 @@
 # Reference: https://build-cpp.github.io/cmkr/cmake-toml
 [project]
 name = "hello_from_c"
+cmake-after = "set(CMAKE_EXPORT_COMPILE_COMMANDS ON)"
 
 # get hello_from_rust
 [fetch-content.hello_from_rust]
